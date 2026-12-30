@@ -14,13 +14,15 @@
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../icon.png">
 <link rel="preload" href="../../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=2">
+<link rel="expect" href="#more" blocking="render">
+<script src="../../motion.js?v=2"></script>
 </head>
 <body class="film" style="--tint:#c6b4a0">
 <nav class="top"><a href="../../#reviews">All reviews</a><span>The 2020s</span></nav>
 <main>
-<header class="mast"><img class="bg" src="../../thumbs/tony.webp" alt="" aria-hidden="true">
-<img class="poster" src="../../posters/tony.jpg" width="600" height="900" alt="Poster for Tony" style="view-transition-name:p-tony">
+<header class="mast"><img class="bg" src="../../blur/tony.webp" alt="" aria-hidden="true">
+<img class="poster" src="../../posters/tony.jpg" width="600" height="900" alt="Poster for Tony" style="background:url(../../thumbs/tony.webp) center/cover">
 <div class="info">
 <h1>Tony</h1>
 <p class="by"><span>2026</span><span>Directed by Matt Johnson</span></p>
@@ -34,9 +36,9 @@
 <a class="src" href="https://letterboxd.com/neilpaliwal/film/tony-2026">Read it on Letterboxd</a>
 </article>
 </main>
-<nav class="pn" aria-label="More reviews">
-<a rel="prev" href="../the-weight/"><img src="../../thumbs/the-weight.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small>The Weight</span></a>
-<a rel="next" href="../whalefall/"><span><small>Next</small>Whalefall</span><img src="../../thumbs/whalefall.webp" width="320" height="480" alt="" loading="lazy"></a>
+<nav class="pn" id="more" aria-label="More reviews">
+<a rel="prev" href="../the-weight/"><img src="../../thumbs/the-weight.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small><span class="n">The Weight</span></span></a>
+<a rel="next" href="../whalefall/"><span><small>Next</small><span class="n">Whalefall</span></span><img src="../../thumbs/whalefall.webp" width="320" height="480" alt="" loading="lazy"></a>
 </nav>
 <script>addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var r=e.key=='ArrowLeft'?'prev':e.key=='ArrowRight'?'next':0;if(r)document.querySelector('a[rel='+r+']').click()})</script>
 </body>

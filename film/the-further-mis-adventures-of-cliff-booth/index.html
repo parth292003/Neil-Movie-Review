@@ -14,15 +14,17 @@
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../icon.png">
 <link rel="preload" href="../../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=2">
+<link rel="expect" href="#more" blocking="render">
+<script src="../../motion.js?v=2"></script>
 </head>
 <body class="film" style="--tint:#99601c">
 <nav class="top"><a href="../../#reviews">All reviews</a><span>The 2020s</span></nav>
 <main>
-<header class="mast"><img class="bg" src="../../thumbs/the-further-mis-adventures-of-cliff-booth.webp" alt="" aria-hidden="true">
-<img class="poster" src="../../posters/the-further-mis-adventures-of-cliff-booth.jpg" width="600" height="900" alt="Poster for The Further Mis-Adventures of Cliff Booth" style="view-transition-name:p-the-further-mis-adventures-of-cliff-booth">
+<header class="mast"><img class="bg" src="../../blur/the-further-mis-adventures-of-cliff-booth.webp" alt="" aria-hidden="true">
+<img class="poster" src="../../posters/the-further-mis-adventures-of-cliff-booth.jpg" width="600" height="900" alt="Poster for The Further Mis-Adventures of Cliff Booth" style="background:url(../../thumbs/the-further-mis-adventures-of-cliff-booth.webp) center/cover">
 <div class="info">
-<h1>The Further Mis-Adventures of Cliff Booth</h1>
+<h1>The Further <span class="nb">Mis-Adventures</span> of Cliff Booth</h1>
 <p class="by"><span>2026</span><span>Directed by David Fincher</span></p>
 <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
 <p class="w">Watched <time datetime="2026-11-28">28 November 2026</time> · Liked</p>
@@ -33,9 +35,9 @@
 <a class="src" href="https://letterboxd.com/neilpaliwal/film/the-further-mis-adventures-of-cliff-booth">Read it on Letterboxd</a>
 </article>
 </main>
-<nav class="pn" aria-label="More reviews">
-<a rel="prev" href="../the-end-of-oak-street/"><img src="../../thumbs/the-end-of-oak-street.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small>The End of Oak Street</span></a>
-<a rel="next" href="../the-invite/"><span><small>Next</small>The Invite</span><img src="../../thumbs/the-invite.webp" width="320" height="480" alt="" loading="lazy"></a>
+<nav class="pn" id="more" aria-label="More reviews">
+<a rel="prev" href="../the-end-of-oak-street/"><img src="../../thumbs/the-end-of-oak-street.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small><span class="n">The End of Oak Street</span></span></a>
+<a rel="next" href="../the-invite/"><span><small>Next</small><span class="n">The Invite</span></span><img src="../../thumbs/the-invite.webp" width="320" height="480" alt="" loading="lazy"></a>
 </nav>
 <script>addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var r=e.key=='ArrowLeft'?'prev':e.key=='ArrowRight'?'next':0;if(r)document.querySelector('a[rel='+r+']').click()})</script>
 </body>

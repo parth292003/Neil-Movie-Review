@@ -14,13 +14,15 @@
 <link rel="icon" href="../../icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../icon.png">
 <link rel="preload" href="../../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../style.css?v=2">
+<link rel="expect" href="#more" blocking="render">
+<script src="../../motion.js?v=2"></script>
 </head>
 <body class="film" style="--tint:#110806">
 <nav class="top"><a href="../../#reviews">All reviews</a><span>The 2020s</span></nav>
 <main>
-<header class="mast"><img class="bg" src="../../thumbs/clayface.webp" alt="" aria-hidden="true">
-<img class="poster" src="../../posters/clayface.jpg" width="600" height="900" alt="Poster for Clayface" style="view-transition-name:p-clayface">
+<header class="mast"><img class="bg" src="../../blur/clayface.webp" alt="" aria-hidden="true">
+<img class="poster" src="../../posters/clayface.jpg" width="600" height="900" alt="Poster for Clayface" style="background:url(../../thumbs/clayface.webp) center/cover">
 <div class="info">
 <h1>Clayface</h1>
 <p class="by"><span>2026</span><span>Directed by James Watkins</span></p>
@@ -33,9 +35,9 @@
 <a class="src" href="https://letterboxd.com/neilpaliwal/film/clayface">Read it on Letterboxd</a>
 </article>
 </main>
-<nav class="pn" aria-label="More reviews">
-<a rel="prev" href="../balls-up/"><img src="../../thumbs/balls-up.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small>Balls Up</span></a>
-<a rel="next" href="../dhurandhar-the-revenge/"><span><small>Next</small>Dhurandhar The Revenge</span><img src="../../thumbs/dhurandhar-the-revenge.webp" width="320" height="480" alt="" loading="lazy"></a>
+<nav class="pn" id="more" aria-label="More reviews">
+<a rel="prev" href="../balls-up/"><img src="../../thumbs/balls-up.webp" width="320" height="480" alt="" loading="lazy"><span><small>Previous</small><span class="n">Balls Up</span></span></a>
+<a rel="next" href="../dhurandhar-the-revenge/"><span><small>Next</small><span class="n">Dhurandhar The Revenge</span></span><img src="../../thumbs/dhurandhar-the-revenge.webp" width="320" height="480" alt="" loading="lazy"></a>
 </nav>
 <script>addEventListener('keydown',function(e){if(e.metaKey||e.ctrlKey||e.altKey)return;var r=e.key=='ArrowLeft'?'prev':e.key=='ArrowRight'?'next':0;if(r)document.querySelector('a[rel='+r+']').click()})</script>
 </body>
